@@ -398,7 +398,7 @@ mark.fill { background: var(--warm-bg); color: var(--warm); padding: 0 4px; bord
             <tr><td>Infos manquantes repérées</td><td class="us">Budget, date, lieu… listés pour chaque demande</td><td>Non</td><td>Seulement si vous le demandez</td></tr>
             <tr><td>Suivi des demandes</td><td class="us">Un tableau simple de vos demandes et relances</td><td>Rarement, ou via un CRM payant</td><td>Non</td></tr>
             <tr><td>Changer de boîte mail</td><td class="us">Non, tout reste dans votre Gmail</td><td>Souvent, une nouvelle appli</td><td>Non</td></tr>
-            <tr><td>Prix</td><td class="us">290 € le pilote, puis 49 €/mois</td><td>Environ 30 à 50 $ par mois et par personne</td><td>0 à 20 € par mois, mais votre temps</td></tr>
+            <tr><td>Prix</td><td class="us">199 € le pilote, puis 49 €/mois (ou 24 €/mois en Essentiel)</td><td>Environ 30 à 50 $ par mois et par personne</td><td>0 à 20 € par mois, mais votre temps</td></tr>
           </tbody>
         </table>
       </div>
@@ -432,7 +432,7 @@ mark.fill { background: var(--warm-bg); color: var(--warm); padding: 0 4px; bord
       <div class="price">
         <div class="price-card">
           <p class="eyebrow">Pilote Tsilo</p>
-          <div class="amount" style="margin-top:10px">290 € <small>une fois</small></div>
+          <div class="amount" style="margin-top:10px">199 € <small>une fois</small></div>
           <p class="then">Puis 49 € par mois si vous continuez. Sans engagement.</p>
           <ul class="list">
             <li>Installation sur votre Gmail et votre tableau en 1 h, avec vous</li>
@@ -514,8 +514,9 @@ mark.fill { background: var(--warm-bg); color: var(--warm); padding: 0 4px; bord
       <h3>1. Objet</h3>
       <p>Tsilo AI installe et fait fonctionner une automatisation qui trie les demandes reçues sur la boîte Gmail du client, les inscrit dans un tableau Google Sheets et prépare un brouillon de réponse. Tsilo AI n'envoie jamais de message à la place du client.</p>
       <h3>2. Offre et prix</h3>
-      <p>Pilote de 30 jours : 290 € (TVA non applicable, art. 293 B du CGI), payable à la commande. Il comprend l'installation (environ 1 heure, avec le client), le fonctionnement pendant 30 jours, un point à J+7 et un bilan à J+30.<br>
-      Suivi mensuel après le pilote : 49 € par mois, sans engagement, payable en début de mois. Il n'est dû que si le client choisit de continuer.</p>
+      <p>Pilote de 30 jours : 199 € (TVA non applicable, art. 293 B du CGI), payable à la commande. Il comprend l'installation (environ 1 heure, avec le client), le fonctionnement pendant 30 jours, un point à J+7 et un bilan à J+30.<br>
+      Suivi mensuel après le pilote : 49 € par mois, sans engagement, payable en début de mois. Il n'est dû que si le client choisit de continuer.<br>
+      Formule Essentiel : 24 € par mois, sans engagement, payable en début de mois, pour 1 boîte Gmail et jusqu'à 100 demandes par mois, installée par le client avec le guide fourni. Formule Équipe : à partir de 149 € par mois pour 3 boîtes, plus 390 € d'installation, selon devis.</p>
       <h3>3. Commande</h3>
       <p>La commande est ferme après acceptation écrite du devis (e-mail suffisant) et paiement du pilote.</p>
       <h3>4. Paiement</h3>
@@ -1011,7 +1012,7 @@ const TOUR=[
  {pane:"inbox", focus:"#detail", sel:1, title:"3. La réponse déjà écrite", say:"« Tsilo a repéré ce qu'il manque (le budget, le lieu) et a préparé une réponse avec vos tarifs. Vous relisez, vous envoyez. Rien ne part sans vous. »", ask:"Combien de temps vous prend une réponse comme celle-ci aujourd'hui ?"},
  {pane:"follow", focus:"#follow", title:"4. Les relances", say:"« Les clients qui n'ont pas répondu depuis 3 jours remontent ici, avec une relance polie déjà prête. C'est là qu'on récupère les affaires perdues. »", ask:"Vous arrive-t-il d'oublier de relancer un devis ?"},
  {pane:"table", focus:"#kpis-deal", title:"5. Le suivi des devis", say:"« Tout est aussi dans un Google Sheets : vous voyez combien d'argent est en discussion et ce que vous avez gagné. »", ask:"Où suivez-vous vos devis aujourd'hui ?"},
- {pane:"inbox", focus:null, title:"6. L'offre", say:"« Je vous propose un pilote de 30 jours à 290 € : j'installe tout avec vous en 1 heure, on fait un point à J+7 et un bilan à J+30. Si vous continuez, c'est 49 € par mois, sans engagement. »", ask:"Est-ce qu'on bloque l'heure d'installation cette semaine ou la semaine prochaine ?"}
+ {pane:"inbox", focus:null, title:"6. L'offre", say:"« Je vous propose un pilote de 30 jours à 199 € : j'installe tout avec vous en 1 heure, on fait un point à J+7 et un bilan à J+30. Si vous continuez, c'est 49 € par mois, sans engagement. »", ask:"Est-ce qu'on bloque l'heure d'installation cette semaine ou la semaine prochaine ?"}
 ];
 let tourI=-1;
 function showTour(i){
