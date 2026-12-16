@@ -838,7 +838,7 @@ html.pre .dot{scale:0}
    <p class="others-t">Pas encore sûr ? <a href="#essai">Testez d'abord gratuitement sur 3 de vos mails</a>. Ou choisissez une autre formule :</p>
    <div class="others">
     <a class="other pm" href="https://buy.stripe.com/5kQcN7bp3aQW1vA0ByaVa02" target="_blank" rel="noopener"><b>Tsilo Essentiel · 24 €/mois</b><span>Vous l'installez seul en 15 min. 1 boîte Gmail, 100 demandes par mois.</span></a>
-    <a class="other pa" href="#contact" data-offer="Tsilo Essentiel annuel (240 €/an)"><b>Tsilo Essentiel · 240 €/an</b><span>2 mois offerts (20 €/mois). 1 boîte Gmail, 100 demandes par mois.</span></a>
+    <a class="other pa" href="https://buy.stripe.com/00wcN764J6AG0rwgAwaVa04" target="_blank" rel="noopener"><b>Tsilo Essentiel · 240 €/an</b><span>2 mois offerts (20 €/mois). 1 boîte Gmail, 100 demandes par mois.</span></a>
     <a class="other" href="#contact" data-offer="Pack métier (39 €)"><b>Pack métier · 39 €</b><span>Vous l'installez vous-même, avec un guide écrit.</span></a>
     <a class="other" href="#contact" data-offer="Pack 10 métiers (99 €)"><b>Pack 10 métiers · 99 €</b><span>Pour les agences qui équipent leurs clients.</span></a>
     <a class="other" href="#contact" data-offer="Tsilo Équipe (dès 149 €/mois)"><b>Tsilo Équipe · dès 149 €/mois</b><span>Une boîte commune triée pour 3 à 15 personnes.</span></a>
@@ -912,7 +912,7 @@ html.pre .dot{scale:0}
      <label for="c-msg">Votre message (facultatif)<textarea id="c-msg" rows="3"></textarea></label>
      <p class="note" id="c-essai">Pour l'essai, ne collez pas vos mails ici : je vous réponds par e-mail avec la marche à suivre.</p>
      <label class="hp" aria-hidden="true">Site web<input id="c-site" tabindex="-1" autocomplete="off"></label>
-     <button class="btn" type="submit">Préparer mon e-mail</button>
+     <button class="btn" type="submit">Envoyer ma demande</button>
      <p class="note">Vous préférez écrire directement ? <a href="mailto:contact.tsiloai@gmail.com">contact.tsiloai@gmail.com</a><br>Vos données servent uniquement à vous recontacter. <a href="#legal">Confidentialité</a></p>
      <p class="note ok" id="c-note" role="status"></p>
     </form>
@@ -974,7 +974,7 @@ html.pre .dot{scale:0}
       <h4>Qui est responsable ?</h4>
       <p>Noa Rajaonarison, entrepreneur individuel, nom commercial Tsilo AI (SIRET 133 386 219 00017), contact.tsiloai@gmail.com.</p>
       <h4>Quelles données sur ce site ?</h4>
-      <p>Le formulaire de contact recueille votre prénom, votre e-mail, votre activité et le nombre de demandes que vous recevez. Ce site n'utilise pas de cookies publicitaires.</p>
+      <p>Le formulaire de contact recueille votre prénom, votre e-mail, votre activité, le nombre de demandes que vous recevez, l'offre choisie et votre message. Ces informations sont transmises via Make (Celonis) et enregistrées dans un tableau Google Sheets, uniquement pour vous répondre. Ce site n'utilise pas de cookies publicitaires.</p>
       <p>Pour l'essai gratuit, les 3 mails que vous m'envoyez sont analysés avec un service d'IA (Claude, d'Anthropic), puis supprimés une fois le résultat envoyé. Retirez avant les noms, téléphones et adresses.</p>
       <p>Le bouton « Parler à Tsilo à voix haute » ouvre l'assistant vocal d'ElevenLabs, sur le site d'ElevenLabs. La conversation est traitée et peut être enregistrée par ElevenLabs, selon sa propre politique de confidentialité. N'y donnez pas d'informations sensibles.</p>
       <h4>Pourquoi ?</h4>
@@ -1164,8 +1164,12 @@ html.pre .dot{scale:0}
     const sujet='Demande Tsilo AI – '+v('#c-offer')+' – '+v('#c-name');
     const corps='Bonjour Noa,\n\nJe suis intéressé(e) par : '+v('#c-offer')+'\nPrénom : '+v('#c-name')+'\nE-mail : '+v('#c-mail')+'\nActivité : '+v('#c-job')+'\nDemandes par semaine : '+v('#c-vol')+'\n\n'+(v('#c-msg')||'')+'\n';
     const url='mailto:contact.tsiloai@gmail.com?subject='+encodeURIComponent(sujet)+'&body='+encodeURIComponent(corps);
-    const a=document.createElement('a'); a.href=url; a.target='_blank'; a.rel='noopener'; document.body.appendChild(a); a.click(); a.remove();
-    n.style.color=''; n.innerHTML='Votre messagerie s’ouvre avec la demande déjà écrite : il ne reste qu’à cliquer sur <b>Envoyer</b>. Rien ne s’ouvre ? <a href="'+url+'" target="_blank" rel="noopener">Cliquez ici</a> ou écrivez à contact.tsiloai@gmail.com.';});
+    const btn=e.target.querySelector('button[type=submit]'); btn.disabled=true; n.style.color=''; n.textContent='Envoi en cours…';
+    const body=new URLSearchParams({prenom:v('#c-name'),email:v('#c-mail'),activite:v('#c-job'),volume:v('#c-vol'),offre:v('#c-offer'),message:v('#c-msg'),page:location.href});
+    fetch('https://hook.eu1.make.com/kj4ktmgvrwusx7rgj8dg5b1yi02fsjgh',{method:'POST',mode:'no-cors',body})
+      .then(()=>{n.innerHTML='Merci, votre demande est bien partie. Noa vous répond par e-mail sous 24 h (jours ouvrés).'; e.target.reset();})
+      .catch(()=>{n.style.color='#B4441D'; n.innerHTML='L’envoi n’a pas marché. <a href="'+url+'" target="_blank" rel="noopener">Écrivez-moi directement</a> (contact.tsiloai@gmail.com).';})
+      .finally(()=>{btn.disabled=false;});});
   {const s=$('#c-offer'), t=$('#c-essai'); const u=()=>{t.hidden=!s.value.startsWith('Essai')}; s.addEventListener('change',u); document.querySelectorAll('[data-offer]').forEach(a=>a.addEventListener('click',()=>setTimeout(u,0))); u();}
   /* liens vers les textes légaux : ouvrir le bon bloc */
   const openLegal=()=>{const id=location.hash.slice(1); const d=document.getElementById(id); if(d&&d.tagName==='DETAILS') d.open=true;};
