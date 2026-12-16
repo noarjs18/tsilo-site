@@ -518,6 +518,11 @@ h1 .accent{background:linear-gradient(92deg,var(--cobalt) 0%,var(--violet) 50%,v
 .offer.solo .o-price{font-size:60px}
 .offer.solo .ticks{margin:0;font-size:16px}
 .offer.solo .btn{width:auto;margin-top:22px}
+.billing{display:flex;gap:4px;width:max-content;margin:0 auto 22px;padding:4px;border-radius:999px;background:rgba(255,255,255,.6);box-shadow:inset 0 0 0 1px rgba(90,110,190,.14)}
+.billing button{border:0;background:none;font:inherit;font-size:14px;font-weight:540;color:#4A5680;padding:8px 16px;border-radius:999px;cursor:pointer}
+.billing button[aria-pressed="true"]{background:#fff;color:var(--ink);box-shadow:0 2px 8px rgba(60,30,140,.14)}
+.billing em{font-style:normal;font-size:12px;color:var(--violet);margin-left:4px}
+#offres .pa{display:none}#offres.annual .pa{display:inline}#offres.annual a.pa{display:block}#offres.annual .pm{display:none}
 .others-t{text-align:center;margin:44px 0 14px;color:var(--muted);font-size:15px}
 .others{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:980px;margin:0 auto}
 .other{display:block;padding:16px 18px;border:1px solid rgba(28,37,80,.12);border-radius:14px;text-decoration:none;color:inherit;background:rgba(255,255,255,.55);transition:border-color .2s}
@@ -818,12 +823,13 @@ html.pre .dot{scale:0}
   <div class="wrap">
    <p class="kick">Les offres</p>
    <h2 id="t-offres">Pour commencer : un pilote de 30 jours, installé avec vous.</h2>
+   <div class="billing" role="group" aria-label="Facturation"><button type="button" data-b="m" aria-pressed="true">Mensuel</button><button type="button" data-b="a" aria-pressed="false">Annuel <em>2 mois offerts</em></button></div>
    <article class="offer glass star solo">
     <div class="solo-l">
      <p class="badge">L'offre pour démarrer</p>
      <p class="o-name">Pilote 30 jours</p>
      <p class="o-price">199 €<small>une fois</small></p>
-     <p class="o-for">Puis 49 €/mois si vous continuez. Sans engagement : au bout de 30 jours, vous pouvez simplement arrêter.</p>
+     <p class="o-for">Puis <span class="pm">49 €/mois</span><span class="pa">490 €/an (2 mois offerts)</span> si vous continuez. Sans engagement : au bout de 30 jours, vous pouvez simplement arrêter.</p>
      <a class="btn" href="https://buy.stripe.com/eVq28t9gV3ou8Y2840aVa01" target="_blank" rel="noopener">Réserver mon pilote · 199 €</a>
      <p class="o-for" style="margin-top:.6rem">Paiement sécurisé par Stripe (carte bancaire). <a href="#contact" data-offer="Pilote 30 jours (199 €)">Une question avant ? Écrivez-moi.</a></p>
     </div>
@@ -831,7 +837,8 @@ html.pre .dot{scale:0}
    </article>
    <p class="others-t">Pas encore sûr ? <a href="#essai">Testez d'abord gratuitement sur 3 de vos mails</a>. Ou choisissez une autre formule :</p>
    <div class="others">
-    <a class="other" href="https://buy.stripe.com/5kQcN7bp3aQW1vA0ByaVa02" target="_blank" rel="noopener"><b>Tsilo Essentiel · 24 €/mois</b><span>Vous l'installez seul en 15 min. 1 boîte Gmail, 100 demandes par mois.</span></a>
+    <a class="other pm" href="https://buy.stripe.com/5kQcN7bp3aQW1vA0ByaVa02" target="_blank" rel="noopener"><b>Tsilo Essentiel · 24 €/mois</b><span>Vous l'installez seul en 15 min. 1 boîte Gmail, 100 demandes par mois.</span></a>
+    <a class="other pa" href="#contact" data-offer="Tsilo Essentiel annuel (240 €/an)"><b>Tsilo Essentiel · 240 €/an</b><span>2 mois offerts (20 €/mois). 1 boîte Gmail, 100 demandes par mois.</span></a>
     <a class="other" href="#contact" data-offer="Pack métier (39 €)"><b>Pack métier · 39 €</b><span>Vous l'installez vous-même, avec un guide écrit.</span></a>
     <a class="other" href="#contact" data-offer="Pack 10 métiers (99 €)"><b>Pack 10 métiers · 99 €</b><span>Pour les agences qui équipent leurs clients.</span></a>
     <a class="other" href="#contact" data-offer="Tsilo Équipe (dès 149 €/mois)"><b>Tsilo Équipe · dès 149 €/mois</b><span>Une boîte commune triée pour 3 à 15 personnes.</span></a>
@@ -895,7 +902,7 @@ html.pre .dot{scale:0}
       <label for="c-mail">Votre e-mail<input id="c-mail" type="email" required autocomplete="email"></label>
      </div>
      <label for="c-offer">L'offre qui vous intéresse
-      <select id="c-offer"><option>Essai gratuit (3 mails)</option><option>Pilote 30 jours (199 €)</option><option>Tsilo Essentiel (24 €/mois)</option><option>Pack métier (39 €)</option><option>Pack 10 métiers (99 €)</option><option>Tsilo Équipe (dès 149 €/mois)</option><option>Je ne sais pas encore</option></select></label>
+      <select id="c-offer"><option>Essai gratuit (3 mails)</option><option>Pilote 30 jours (199 €)</option><option>Tsilo Essentiel (24 €/mois)</option><option>Tsilo Essentiel annuel (240 €/an)</option><option>Pack métier (39 €)</option><option>Pack 10 métiers (99 €)</option><option>Tsilo Équipe (dès 149 €/mois)</option><option>Je ne sais pas encore</option></select></label>
      <div class="two">
       <label for="c-job">Votre activité
        <select id="c-job"><option>Freelance</option><option>Agence com / marketing</option><option>Événementiel</option><option>Coach / consultant</option><option>Graphiste / créatif</option><option>Autre</option></select></label>
@@ -943,7 +950,7 @@ html.pre .dot{scale:0}
       <h4>2. Offre et prix</h4>
       <p>Pilote de 30 jours : 199 € (TVA non applicable, art. 293 B du CGI), payable à la commande. Il comprend l'installation (environ 1 heure, guidée par écrit), le fonctionnement pendant 30 jours, un point à J+7 et un bilan à J+30.<br>
       Suivi mensuel après le pilote : 49 € par mois, sans engagement, payable en début de mois. Il n'est dû que si le client choisit de continuer.<br>
-      Formule Essentiel : 24 € par mois, sans engagement, payable en début de mois, pour 1 boîte Gmail et jusqu'à 100 demandes par mois, installée par le client avec le guide fourni. Formule Équipe : à partir de 149 € par mois pour 3 boîtes, plus 390 € d'installation, selon devis.</p>
+      Formule Essentiel : 24 € par mois, sans engagement, payable en début de mois, pour 1 boîte Gmail et jusqu'à 100 demandes par mois, installée par le client avec le guide fourni. Paiement annuel possible (2 mois offerts) : suivi à 490 € par an, formule Essentiel à 240 € par an, payable d'avance pour 12 mois. L'abonnement annuel se renouvelle chaque année, sauf si le client l'arrête avant l'échéance par simple e-mail ; une année commencée n'est pas remboursée au prorata. Formule Équipe : à partir de 149 € par mois pour 3 boîtes, plus 390 € d'installation, selon devis.</p>
       <h4>3. Commande</h4>
       <p>La commande est ferme après acceptation écrite du devis (e-mail suffisant) et paiement du pilote.</p>
       <h4>4. Paiement</h4>
@@ -1117,7 +1124,7 @@ html.pre .dot{scale:0}
   const p=document.querySelector('.panel'), tabs=[...p.querySelectorAll('[role=tab]')];
   const T=p.querySelector('.p-title'), S=p.querySelector('.p-sub'), M=p.querySelector('.p-more'), F=p.querySelector('.p-foot'), tl=p.querySelector('.tl');
   const O={
-   essentiel:{t:'24 €<small>/mois</small>', s:'<b>1 boîte Gmail</b>,<br>jusqu’à 100 demandes par mois.<br><b>Vous l’installez en 15 min.</b>', m:'Sans engagement, arrêt à tout moment.', f:'Rien n’est envoyé sans votre accord.'},
+   essentiel:{t:'24 €<small>/mois</small>', s:'<b>1 boîte Gmail</b>,<br>jusqu’à 100 demandes par mois.<br><b>Vous l’installez en 15 min.</b>', m:'Sans engagement. Ou 240 €/an : 2 mois offerts.', f:'Rien n’est envoyé sans votre accord.'},
    pack:{t:'Dès 39 €<small>une fois</small>', s:'Le scénario Make de votre<br>métier + un guide écrit.<br><b>Vous l’installez vous-même.</b>', m:'Pack métier 39 € · Pack 10 métiers 99 €.', f:'Rien n’est envoyé sans votre accord.'},
    pilote:{t:'199 €', s:'<b>30 jours</b> sur votre Gmail,<br>installation comprise,<br>puis 49 €/mois ensuite.', m:'', f:null},
    dix:{t:'99 €<small>une fois</small>', s:'Les <b>10 packs métier</b>,<br>avec une licence pour<br>les installer chez vos clients.', m:'Pour les agences et freelances qui équipent leurs propres clients.', f:'Rien n’est envoyé sans votre accord.'},
@@ -1202,5 +1209,6 @@ html.pre .dot{scale:0}
   const q=matchMedia('(min-aspect-ratio: 1/1)'); q.addEventListener('change',()=>{ if(q.matches) set(false); });
 })();
 </script>
+<script>(()=>{const sec=document.getElementById('offres');if(!sec)return;const bs=[...sec.querySelectorAll('.billing button')];bs.forEach(b=>b.addEventListener('click',()=>{const a=b.dataset.b==='a';sec.classList.toggle('annual',a);bs.forEach(x=>x.setAttribute('aria-pressed',x===b));}));})();</script>
 </body>
 </html>
