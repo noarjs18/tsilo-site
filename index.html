@@ -710,7 +710,9 @@ html.pre .dot{scale:0}
     </div>
     <aside class="panel l c r" style="--x:58;--y:-180" aria-label="Nos offres" data-offer="pilote">
      <div class="tabs" role="tablist" aria-label="Choisir une offre">
-      <button type="button" role="tab" data-o="pilote" aria-selected="true">Pilote 30 jours</button>
+      <button type="button" role="tab" data-o="essentiel" aria-selected="false">Essentiel</button>
+      <button type="button" role="tab" data-o="pilote" aria-selected="true">Pilote</button>
+      <button type="button" role="tab" data-o="pack" aria-selected="false">Packs</button>
      </div>
      <span class="p-title swap">199 €</span>
      <span class="dot"></span>
@@ -1115,7 +1117,8 @@ html.pre .dot{scale:0}
   const p=document.querySelector('.panel'), tabs=[...p.querySelectorAll('[role=tab]')];
   const T=p.querySelector('.p-title'), S=p.querySelector('.p-sub'), M=p.querySelector('.p-more'), F=p.querySelector('.p-foot'), tl=p.querySelector('.tl');
   const O={
-   pack:{t:'39 €<small>une fois</small>', s:'Le scénario Make de votre<br>métier + un guide écrit.<br><b>Vous l’installez vous-même.</b>', m:'10 métiers : coachs, graphistes, artisans, immobilier…', f:'Rien n’est envoyé sans votre accord.'},
+   essentiel:{t:'24 €<small>/mois</small>', s:'<b>1 boîte Gmail</b>,<br>jusqu’à 100 demandes par mois.<br><b>Vous l’installez en 15 min.</b>', m:'Sans engagement, arrêt à tout moment.', f:'Rien n’est envoyé sans votre accord.'},
+   pack:{t:'Dès 39 €<small>une fois</small>', s:'Le scénario Make de votre<br>métier + un guide écrit.<br><b>Vous l’installez vous-même.</b>', m:'Pack métier 39 € · Pack 10 métiers 99 €.', f:'Rien n’est envoyé sans votre accord.'},
    pilote:{t:'199 €', s:'<b>30 jours</b> sur votre Gmail,<br>installation comprise,<br>puis 49 €/mois ensuite.', m:'', f:null},
    dix:{t:'99 €<small>une fois</small>', s:'Les <b>10 packs métier</b>,<br>avec une licence pour<br>les installer chez vos clients.', m:'Pour les agences et freelances qui équipent leurs propres clients.', f:'Rien n’est envoyé sans votre accord.'},
    equipe:{t:'Dès 149 €<small>/mois</small>', s:'Une boîte commune<br>(contact@) triée pour<br><b>toute l’équipe</b>, 3 à 15 pers.', m:'Dès 149 €/mois pour 3 boîtes, + 390 € d’installation. Devis exact après un échange écrit.', f:'Rien n’est envoyé sans votre accord.'}
