@@ -202,6 +202,7 @@ def fabriquer(src, code, fichier=""):
     p = p.replace('rel="canonical" href="%s"' % SITE, 'rel="canonical" href="%s%s/"' % (SITE, code)).replace('og:url" content="%s"' % SITE, 'og:url" content="%s%s/"' % (SITE, code))
     p = re.sub(r'<meta name="claude:search"[^>]*>\n', "", p)
     p = p.replace('"media/', '"../media/')
+    p = p.replace('"https://boutique.tsilo.fr/', '"https://boutique.tsilo.fr/%s/' % code)
     return habiller(p, code, d, fichier)
 
 
