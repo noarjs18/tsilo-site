@@ -1,0 +1,12 @@
+{
+  "fr": {"nom": "Français", "court": "FR", "lang": "fr", "loc": "fr-FR"},
+  "en": {"nom": "English", "court": "EN", "lang": "en", "loc": "en-IE"},
+  "es": {"nom": "Español", "court": "ES", "lang": "es", "loc": "es-ES"},
+  "pt": {"nom": "Português", "court": "PT", "lang": "pt", "loc": "pt-PT"},
+  "de": {"nom": "Deutsch", "court": "DE", "lang": "de", "loc": "de-DE"},
+  "it": {"nom": "Italiano", "court": "IT", "lang": "it", "loc": "it-IT"},
+  "nl": {"nom": "Nederlands", "court": "NL", "lang": "nl", "loc": "nl-NL"},
+  "ar": {"nom": "العربية", "court": "ع", "lang": "ar", "dir": "rtl", "loc": "ar-u-nu-latn"},
+  "zh": {"nom": "简体中文", "court": "中文", "lang": "zh-Hans", "loc": "zh-CN"},
+  "ja": {"nom": "日本語", "court": "日本語", "lang": "ja", "loc": "ja-JP"}
+}
