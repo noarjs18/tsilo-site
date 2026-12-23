@@ -170,6 +170,12 @@
  "Pack métier (39 €)": "单行业套件（39 €）",
  "Pack 10 métiers (99 €)": "10 行业套件（99 €）",
  "Tsilo Équipe (dès 149 €/mois)": "Tsilo 团队版（149 €/月起）",
+ "Tsilo Entreprise · sur devis": "Tsilo 企业版 · 按需报价",
+ "On commence par un seul service, pendant 30 jours. Prix fixé après un questionnaire écrit.": "先从一个部门开始，为期 30 天。填写书面问卷后确定价格。",
+ "Et pour une grande entreprise ?": "大型企业怎么办？",
+ "On commence par un seul service, par exemple le commercial, pendant 30 jours. Vous répondez d'abord à un questionnaire écrit (nombre de boîtes, messagerie, volume, langues), puis je vous envoie un devis. Rien n'est branché avant un accord écrit sur les données, et Tsilo ne prépare que des brouillons. Si votre besoin dépasse ce que Tsilo sait faire aujourd'hui, je vous le dis avant tout paiement.": "先从一个部门开始，例如销售部，为期 30 天。您先填写一份书面问卷（邮箱数量、邮件系统、邮件量、语言），然后我给您发送报价。在签订书面数据协议之前，不会连接任何内容，而且 Tsilo 只准备草稿。如果您的需求超出 Tsilo 目前的能力，我会在付款之前告诉您。",
+ "Tsilo Entreprise (sur devis)": "Tsilo 企业版（按需报价）",
+ "Formule Entreprise : sur devis uniquement. Le devis fixe le service concerné, le nombre de boîtes, la durée (30 jours pour commencer), le prix et l'accord sur les données personnelles. Rien n'est installé avant son acceptation écrite.": "企业版：仅按报价提供。报价单确定相关部门、邮箱数量、期限（起步 30 天）、价格以及个人数据协议。在书面接受报价之前，不会进行任何安装。",
  "Je ne sais pas encore": "还不确定",
  "Votre activité": "您的职业",
  "Freelance": "自由职业者",
@@ -300,11 +306,5 @@
  "Lecture": "播放",
  "Fermer le menu": "关闭菜单",
  "Pour la formule Essentiel, le client n'a pas de compte Make à créer. Tsilo AI lui envoie sa clé et le guide sous 48 heures après le paiement. Le client installe lui-même le script dans son compte Google, et les demandes qu'il marque du libellé TSILO sont traitées par le compte Make de Tsilo AI.": "对于基础版方案，客户无需创建 Make 账户。Tsilo AI 在付款后 48 小时内向其发送密钥和指南。客户自行在其 Google 账户中安装脚本，其标记了 TSILO 标签的咨询由 Tsilo AI 的 Make 账户处理。",
- "Boutique": "商店",
- "Tsilo Entreprise · sur devis": "Tsilo 企业版 · 按需报价",
- "On commence par un seul service, pendant 30 jours. Prix fixé après un questionnaire écrit.": "先从一个部门开始，为期 30 天。填写书面问卷后确定价格。",
- "Et pour une grande entreprise ?": "大型企业怎么办？",
- "On commence par un seul service, par exemple le commercial, pendant 30 jours. Vous répondez d'abord à un questionnaire écrit (nombre de boîtes, messagerie, volume, langues), puis je vous envoie un devis. Rien n'est branché avant un accord écrit sur les données, et Tsilo ne prépare que des brouillons. Si votre besoin dépasse ce que Tsilo sait faire aujourd'hui, je vous le dis avant tout paiement.": "先从一个部门开始，例如销售部，为期 30 天。您先填写一份书面问卷（邮箱数量、邮件系统、邮件量、语言），然后我给您发送报价。在签订书面数据协议之前，不会连接任何内容，而且 Tsilo 只准备草稿。如果您的需求超出 Tsilo 目前的能力，我会在付款之前告诉您。",
- "Tsilo Entreprise (sur devis)": "Tsilo 企业版（按需报价）",
- "Formule Entreprise : sur devis uniquement. Le devis fixe le service concerné, le nombre de boîtes, la durée (30 jours pour commencer), le prix et l'accord sur les données personnelles. Rien n'est installé avant son acceptation écrite.": "企业版：仅按报价提供。报价单确定相关部门、邮箱数量、期限（起步 30 天）、价格以及个人数据协议。在书面接受报价之前，不会进行任何安装。"
+ "Boutique": "商店"
 }

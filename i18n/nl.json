@@ -170,6 +170,12 @@
  "Pack métier (39 €)": "Beroepspack (€ 39)",
  "Pack 10 métiers (99 €)": "Pack 10 beroepen (€ 99)",
  "Tsilo Équipe (dès 149 €/mois)": "Tsilo Team (vanaf € 149/maand)",
+ "Tsilo Entreprise · sur devis": "Tsilo Onderneming · op offerte",
+ "On commence par un seul service, pendant 30 jours. Prix fixé après un questionnaire écrit.": "We beginnen met één afdeling, 30 dagen lang. Prijs bepaald na een schriftelijke vragenlijst.",
+ "Et pour une grande entreprise ?": "En voor een groot bedrijf?",
+ "On commence par un seul service, par exemple le commercial, pendant 30 jours. Vous répondez d'abord à un questionnaire écrit (nombre de boîtes, messagerie, volume, langues), puis je vous envoie un devis. Rien n'est branché avant un accord écrit sur les données, et Tsilo ne prépare que des brouillons. Si votre besoin dépasse ce que Tsilo sait faire aujourd'hui, je vous le dis avant tout paiement.": "We beginnen met één afdeling, bijvoorbeeld verkoop, 30 dagen lang. U beantwoordt eerst een schriftelijke vragenlijst (aantal mailboxen, e-mailsysteem, volume, talen), daarna stuur ik u een offerte. Er wordt niets gekoppeld vóór een schriftelijke afspraak over de gegevens, en Tsilo maakt alleen concepten. Als u meer nodig hebt dan Tsilo vandaag kan, zeg ik dat vóór elke betaling.",
+ "Tsilo Entreprise (sur devis)": "Tsilo Onderneming (op offerte)",
+ "Formule Entreprise : sur devis uniquement. Le devis fixe le service concerné, le nombre de boîtes, la durée (30 jours pour commencer), le prix et l'accord sur les données personnelles. Rien n'est installé avant son acceptation écrite.": "Formule Onderneming: alleen op offerte. De offerte bepaalt de betrokken afdeling, het aantal mailboxen, de duur (30 dagen om te beginnen), de prijs en de afspraak over persoonsgegevens. Er wordt niets geïnstalleerd vóór de schriftelijke aanvaarding.",
  "Je ne sais pas encore": "Ik weet het nog niet",
  "Votre activité": "Uw activiteit",
  "Freelance": "Freelancer",
@@ -300,11 +306,5 @@
  "Lecture": "Afspelen",
  "Fermer le menu": "Menu sluiten",
  "Pour la formule Essentiel, le client n'a pas de compte Make à créer. Tsilo AI lui envoie sa clé et le guide sous 48 heures après le paiement. Le client installe lui-même le script dans son compte Google, et les demandes qu'il marque du libellé TSILO sont traitées par le compte Make de Tsilo AI.": "Bij de formule Essential hoeft de klant geen Make-account aan te maken. Tsilo AI stuurt de sleutel en de handleiding binnen 48 uur na betaling. De klant installeert het script zelf in zijn Google-account, en de aanvragen die hij met het label TSILO markeert, worden verwerkt via het Make-account van Tsilo AI.",
- "Boutique": "Winkel",
- "Tsilo Entreprise · sur devis": "Tsilo Onderneming · op offerte",
- "On commence par un seul service, pendant 30 jours. Prix fixé après un questionnaire écrit.": "We beginnen met één afdeling, 30 dagen lang. Prijs bepaald na een schriftelijke vragenlijst.",
- "Et pour une grande entreprise ?": "En voor een groot bedrijf?",
- "On commence par un seul service, par exemple le commercial, pendant 30 jours. Vous répondez d'abord à un questionnaire écrit (nombre de boîtes, messagerie, volume, langues), puis je vous envoie un devis. Rien n'est branché avant un accord écrit sur les données, et Tsilo ne prépare que des brouillons. Si votre besoin dépasse ce que Tsilo sait faire aujourd'hui, je vous le dis avant tout paiement.": "We beginnen met één afdeling, bijvoorbeeld verkoop, 30 dagen lang. U beantwoordt eerst een schriftelijke vragenlijst (aantal mailboxen, e-mailsysteem, volume, talen), daarna stuur ik u een offerte. Er wordt niets gekoppeld vóór een schriftelijke afspraak over de gegevens, en Tsilo maakt alleen concepten. Als u meer nodig hebt dan Tsilo vandaag kan, zeg ik dat vóór elke betaling.",
- "Tsilo Entreprise (sur devis)": "Tsilo Onderneming (op offerte)",
- "Formule Entreprise : sur devis uniquement. Le devis fixe le service concerné, le nombre de boîtes, la durée (30 jours pour commencer), le prix et l'accord sur les données personnelles. Rien n'est installé avant son acceptation écrite.": "Formule Onderneming: alleen op offerte. De offerte bepaalt de betrokken afdeling, het aantal mailboxen, de duur (30 dagen om te beginnen), de prijs en de afspraak over persoonsgegevens. Er wordt niets geïnstalleerd vóór de schriftelijke aanvaarding."
+ "Boutique": "Winkel"
 }

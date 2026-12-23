@@ -170,6 +170,12 @@
  "Pack métier (39 €)": "Trade pack (€39)",
  "Pack 10 métiers (99 €)": "10-trade pack (€99)",
  "Tsilo Équipe (dès 149 €/mois)": "Tsilo Team (from €149/month)",
+ "Tsilo Entreprise · sur devis": "Tsilo Enterprise · on quote",
+ "On commence par un seul service, pendant 30 jours. Prix fixé après un questionnaire écrit.": "We start with a single department, for 30 days. Price set after a written questionnaire.",
+ "Et pour une grande entreprise ?": "What about a large company?",
+ "On commence par un seul service, par exemple le commercial, pendant 30 jours. Vous répondez d'abord à un questionnaire écrit (nombre de boîtes, messagerie, volume, langues), puis je vous envoie un devis. Rien n'est branché avant un accord écrit sur les données, et Tsilo ne prépare que des brouillons. Si votre besoin dépasse ce que Tsilo sait faire aujourd'hui, je vous le dis avant tout paiement.": "We start with a single department, sales for example, for 30 days. You first answer a written questionnaire (number of mailboxes, email system, volume, languages), then I send you a quote. Nothing is connected before a written data agreement, and Tsilo only prepares drafts. If you need more than Tsilo can do today, I tell you before any payment.",
+ "Tsilo Entreprise (sur devis)": "Tsilo Enterprise (on quote)",
+ "Formule Entreprise : sur devis uniquement. Le devis fixe le service concerné, le nombre de boîtes, la durée (30 jours pour commencer), le prix et l'accord sur les données personnelles. Rien n'est installé avant son acceptation écrite.": "Enterprise plan: on quote only. The quote sets the department concerned, the number of mailboxes, the duration (30 days to start), the price and the personal data agreement. Nothing is installed before it is accepted in writing.",
  "Je ne sais pas encore": "I don't know yet",
  "Votre activité": "Your activity",
  "Freelance": "Freelancer",
@@ -300,11 +306,5 @@
  "Lecture": "Play",
  "Fermer le menu": "Close the menu",
  "Pour la formule Essentiel, le client n'a pas de compte Make à créer. Tsilo AI lui envoie sa clé et le guide sous 48 heures après le paiement. Le client installe lui-même le script dans son compte Google, et les demandes qu'il marque du libellé TSILO sont traitées par le compte Make de Tsilo AI.": "For the Essential plan, the client has no Make account to create. Tsilo AI sends the key and the guide within 48 hours of payment. The client installs the script in their own Google account, and the enquiries they mark with the TSILO label are processed by Tsilo AI's Make account.",
- "Boutique": "Shop",
- "Tsilo Entreprise · sur devis": "Tsilo Enterprise · on quote",
- "On commence par un seul service, pendant 30 jours. Prix fixé après un questionnaire écrit.": "We start with a single department, for 30 days. Price set after a written questionnaire.",
- "Et pour une grande entreprise ?": "What about a large company?",
- "On commence par un seul service, par exemple le commercial, pendant 30 jours. Vous répondez d'abord à un questionnaire écrit (nombre de boîtes, messagerie, volume, langues), puis je vous envoie un devis. Rien n'est branché avant un accord écrit sur les données, et Tsilo ne prépare que des brouillons. Si votre besoin dépasse ce que Tsilo sait faire aujourd'hui, je vous le dis avant tout paiement.": "We start with a single department, sales for example, for 30 days. You first answer a written questionnaire (number of mailboxes, email system, volume, languages), then I send you a quote. Nothing is connected before a written data agreement, and Tsilo only prepares drafts. If you need more than Tsilo can do today, I tell you before any payment.",
- "Tsilo Entreprise (sur devis)": "Tsilo Enterprise (on quote)",
- "Formule Entreprise : sur devis uniquement. Le devis fixe le service concerné, le nombre de boîtes, la durée (30 jours pour commencer), le prix et l'accord sur les données personnelles. Rien n'est installé avant son acceptation écrite.": "Enterprise plan: on quote only. The quote sets the department concerned, the number of mailboxes, the duration (30 days to start), the price and the personal data agreement. Nothing is installed before it is accepted in writing."
+ "Boutique": "Shop"
 }

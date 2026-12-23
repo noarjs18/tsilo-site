@@ -170,6 +170,12 @@
  "Pack métier (39 €)": "Branchen-Pack (39 €)",
  "Pack 10 métiers (99 €)": "Pack für 10 Branchen (99 €)",
  "Tsilo Équipe (dès 149 €/mois)": "Tsilo Team (ab 149 €/Monat)",
+ "Tsilo Entreprise · sur devis": "Tsilo Unternehmen · auf Anfrage",
+ "On commence par un seul service, pendant 30 jours. Prix fixé après un questionnaire écrit.": "Wir beginnen mit einer einzigen Abteilung, 30 Tage lang. Preis nach einem schriftlichen Fragebogen.",
+ "Et pour une grande entreprise ?": "Und für ein großes Unternehmen?",
+ "On commence par un seul service, par exemple le commercial, pendant 30 jours. Vous répondez d'abord à un questionnaire écrit (nombre de boîtes, messagerie, volume, langues), puis je vous envoie un devis. Rien n'est branché avant un accord écrit sur les données, et Tsilo ne prépare que des brouillons. Si votre besoin dépasse ce que Tsilo sait faire aujourd'hui, je vous le dis avant tout paiement.": "Wir beginnen mit einer einzigen Abteilung, zum Beispiel dem Vertrieb, 30 Tage lang. Sie beantworten zuerst einen schriftlichen Fragebogen (Anzahl der Postfächer, E-Mail-System, Menge, Sprachen), dann schicke ich Ihnen ein Angebot. Vor einer schriftlichen Vereinbarung zu den Daten wird nichts verbunden, und Tsilo bereitet nur Entwürfe vor. Wenn Ihr Bedarf über das hinausgeht, was Tsilo heute kann, sage ich es Ihnen vor jeder Zahlung.",
+ "Tsilo Entreprise (sur devis)": "Tsilo Unternehmen (auf Anfrage)",
+ "Formule Entreprise : sur devis uniquement. Le devis fixe le service concerné, le nombre de boîtes, la durée (30 jours pour commencer), le prix et l'accord sur les données personnelles. Rien n'est installé avant son acceptation écrite.": "Tarif Unternehmen: nur auf Angebot. Das Angebot legt die betroffene Abteilung, die Anzahl der Postfächer, die Dauer (zu Beginn 30 Tage), den Preis und die Vereinbarung zu personenbezogenen Daten fest. Vor der schriftlichen Annahme wird nichts installiert.",
  "Je ne sais pas encore": "Ich weiß es noch nicht",
  "Votre activité": "Ihre Tätigkeit",
  "Freelance": "Freelancer",
@@ -300,11 +306,5 @@
  "Lecture": "Abspielen",
  "Fermer le menu": "Menü schließen",
  "Pour la formule Essentiel, le client n'a pas de compte Make à créer. Tsilo AI lui envoie sa clé et le guide sous 48 heures après le paiement. Le client installe lui-même le script dans son compte Google, et les demandes qu'il marque du libellé TSILO sont traitées par le compte Make de Tsilo AI.": "Beim Tarif Essential muss der Kunde kein Make-Konto erstellen. Tsilo AI sendet ihm den Schlüssel und die Anleitung innerhalb von 48 Stunden nach der Zahlung. Der Kunde installiert das Skript selbst in seinem Google-Konto, und die Anfragen, die er mit dem Label TSILO markiert, werden über das Make-Konto von Tsilo AI verarbeitet.",
- "Boutique": "Shop",
- "Tsilo Entreprise · sur devis": "Tsilo Unternehmen · auf Anfrage",
- "On commence par un seul service, pendant 30 jours. Prix fixé après un questionnaire écrit.": "Wir beginnen mit einer einzigen Abteilung, 30 Tage lang. Preis nach einem schriftlichen Fragebogen.",
- "Et pour une grande entreprise ?": "Und für ein großes Unternehmen?",
- "On commence par un seul service, par exemple le commercial, pendant 30 jours. Vous répondez d'abord à un questionnaire écrit (nombre de boîtes, messagerie, volume, langues), puis je vous envoie un devis. Rien n'est branché avant un accord écrit sur les données, et Tsilo ne prépare que des brouillons. Si votre besoin dépasse ce que Tsilo sait faire aujourd'hui, je vous le dis avant tout paiement.": "Wir beginnen mit einer einzigen Abteilung, zum Beispiel dem Vertrieb, 30 Tage lang. Sie beantworten zuerst einen schriftlichen Fragebogen (Anzahl der Postfächer, E-Mail-System, Menge, Sprachen), dann schicke ich Ihnen ein Angebot. Vor einer schriftlichen Vereinbarung zu den Daten wird nichts verbunden, und Tsilo bereitet nur Entwürfe vor. Wenn Ihr Bedarf über das hinausgeht, was Tsilo heute kann, sage ich es Ihnen vor jeder Zahlung.",
- "Tsilo Entreprise (sur devis)": "Tsilo Unternehmen (auf Anfrage)",
- "Formule Entreprise : sur devis uniquement. Le devis fixe le service concerné, le nombre de boîtes, la durée (30 jours pour commencer), le prix et l'accord sur les données personnelles. Rien n'est installé avant son acceptation écrite.": "Tarif Unternehmen: nur auf Angebot. Das Angebot legt die betroffene Abteilung, die Anzahl der Postfächer, die Dauer (zu Beginn 30 Tage), den Preis und die Vereinbarung zu personenbezogenen Daten fest. Vor der schriftlichen Annahme wird nichts installiert."
+ "Boutique": "Shop"
 }

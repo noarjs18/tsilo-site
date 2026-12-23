@@ -170,6 +170,12 @@
  "Pack métier (39 €)": "Pack por oficio (39 €)",
  "Pack 10 métiers (99 €)": "Pack 10 oficios (99 €)",
  "Tsilo Équipe (dès 149 €/mois)": "Tsilo Equipo (desde 149 €/mes)",
+ "Tsilo Entreprise · sur devis": "Tsilo Empresa · con presupuesto",
+ "On commence par un seul service, pendant 30 jours. Prix fixé après un questionnaire écrit.": "Empezamos por un solo departamento, durante 30 días. Precio fijado tras un cuestionario por escrito.",
+ "Et pour une grande entreprise ?": "¿Y para una gran empresa?",
+ "On commence par un seul service, par exemple le commercial, pendant 30 jours. Vous répondez d'abord à un questionnaire écrit (nombre de boîtes, messagerie, volume, langues), puis je vous envoie un devis. Rien n'est branché avant un accord écrit sur les données, et Tsilo ne prépare que des brouillons. Si votre besoin dépasse ce que Tsilo sait faire aujourd'hui, je vous le dis avant tout paiement.": "Empezamos por un solo departamento, por ejemplo el comercial, durante 30 días. Primero responde a un cuestionario por escrito (número de buzones, sistema de correo, volumen, idiomas) y después le envío un presupuesto. No se conecta nada antes de un acuerdo escrito sobre los datos, y Tsilo solo prepara borradores. Si su necesidad supera lo que Tsilo sabe hacer hoy, se lo digo antes de cualquier pago.",
+ "Tsilo Entreprise (sur devis)": "Tsilo Empresa (con presupuesto)",
+ "Formule Entreprise : sur devis uniquement. Le devis fixe le service concerné, le nombre de boîtes, la durée (30 jours pour commencer), le prix et l'accord sur les données personnelles. Rien n'est installé avant son acceptation écrite.": "Fórmula Empresa: solo con presupuesto. El presupuesto fija el departamento, el número de buzones, la duración (30 días para empezar), el precio y el acuerdo sobre los datos personales. No se instala nada antes de su aceptación por escrito.",
  "Je ne sais pas encore": "Todavía no lo sé",
  "Votre activité": "Su actividad",
  "Freelance": "Autónomo / freelance",
@@ -300,11 +306,5 @@
  "Lecture": "Reproducir",
  "Fermer le menu": "Cerrar el menú",
  "Pour la formule Essentiel, le client n'a pas de compte Make à créer. Tsilo AI lui envoie sa clé et le guide sous 48 heures après le paiement. Le client installe lui-même le script dans son compte Google, et les demandes qu'il marque du libellé TSILO sont traitées par le compte Make de Tsilo AI.": "En la fórmula Esencial, el cliente no tiene que crear una cuenta de Make. Tsilo AI le envía su clave y la guía en las 48 horas siguientes al pago. El cliente instala él mismo el script en su cuenta de Google, y las solicitudes que marca con la etiqueta TSILO se procesan en la cuenta de Make de Tsilo AI.",
- "Boutique": "Tienda",
- "Tsilo Entreprise · sur devis": "Tsilo Empresa · con presupuesto",
- "On commence par un seul service, pendant 30 jours. Prix fixé après un questionnaire écrit.": "Empezamos por un solo departamento, durante 30 días. Precio fijado tras un cuestionario por escrito.",
- "Et pour une grande entreprise ?": "¿Y para una gran empresa?",
- "On commence par un seul service, par exemple le commercial, pendant 30 jours. Vous répondez d'abord à un questionnaire écrit (nombre de boîtes, messagerie, volume, langues), puis je vous envoie un devis. Rien n'est branché avant un accord écrit sur les données, et Tsilo ne prépare que des brouillons. Si votre besoin dépasse ce que Tsilo sait faire aujourd'hui, je vous le dis avant tout paiement.": "Empezamos por un solo departamento, por ejemplo el comercial, durante 30 días. Primero responde a un cuestionario por escrito (número de buzones, sistema de correo, volumen, idiomas) y después le envío un presupuesto. No se conecta nada antes de un acuerdo escrito sobre los datos, y Tsilo solo prepara borradores. Si su necesidad supera lo que Tsilo sabe hacer hoy, se lo digo antes de cualquier pago.",
- "Tsilo Entreprise (sur devis)": "Tsilo Empresa (con presupuesto)",
- "Formule Entreprise : sur devis uniquement. Le devis fixe le service concerné, le nombre de boîtes, la durée (30 jours pour commencer), le prix et l'accord sur les données personnelles. Rien n'est installé avant son acceptation écrite.": "Fórmula Empresa: solo con presupuesto. El presupuesto fija el departamento, el número de buzones, la duración (30 días para empezar), el precio y el acuerdo sobre los datos personales. No se instala nada antes de su aceptación por escrito."
+ "Boutique": "Tienda"
 }
