@@ -214,7 +214,7 @@
  "Propriété intellectuelle": "الملكية الفكرية",
  "Les textes, le logo et la mise en page de ce site appartiennent à Tsilo AI. Toute reproduction sans accord écrit est interdite.": "نصوص هذا الموقع وشعاره وتصميمه ملك لـ Tsilo AI. يُمنع أي نسخ من دون موافقة مكتوبة.",
  "Conditions générales de vente": "الشروط العامة للبيع",
- "Version du 23 décembre 2026. Prestataire : Noa Rajaonarison, EI, nom commercial Tsilo AI, SIRET 133 386 219 00017, contact.tsiloai@gmail.com. Ces conditions s'appliquent uniquement aux prestations vendues à des professionnels (freelances, entreprises, associations), pour les besoins de leur activité. Tsilo AI ne vend pas aux particuliers.": "نسخة 23 ديسمبر 2026. مقدم الخدمة: Noa Rajaonarison, EI، الاسم التجاري Tsilo AI، SIRET 133 386 219 00017، contact.tsiloai@gmail.com. تنطبق هذه الشروط فقط على الخدمات المباعة للمهنيين (المستقلين والشركات والجمعيات) لأغراض نشاطهم. لا يبيع Tsilo AI للأفراد.",
+ "Version du 24 décembre 2026. Prestataire : Noa Rajaonarison, EI, nom commercial Tsilo AI, SIRET 133 386 219 00017, contact.tsiloai@gmail.com. Ces conditions s'appliquent uniquement aux prestations vendues à des professionnels (freelances, entreprises, associations), pour les besoins de leur activité. Tsilo AI ne vend pas aux particuliers.": "نسخة 24 ديسمبر 2026. مقدم الخدمة: Noa Rajaonarison, EI، الاسم التجاري Tsilo AI، SIRET 133 386 219 00017، contact.tsiloai@gmail.com. تنطبق هذه الشروط فقط على الخدمات المباعة للمهنيين (المستقلين والشركات والجمعيات) لأغراض نشاطهم. لا يبيع Tsilo AI للأفراد.",
  "1. Objet": "1. الموضوع",
  "Tsilo AI installe et fait fonctionner une automatisation qui trie les demandes reçues sur la boîte Gmail du client, les inscrit dans un tableau Google Sheets et prépare un brouillon de réponse. Tsilo AI n'envoie jamais de message à la place du client.": "يركّب Tsilo AI ويشغّل أتمتة تفرز الطلبات الواردة إلى صندوق Gmail الخاص بالعميل، وتسجلها في جدول Google Sheets وتُعدّ مسودة رد. لا يرسل Tsilo AI أبدًا رسائل نيابةً عن العميل.",
  "2. Offre et prix": "2. العرض والأسعار",
@@ -243,7 +243,7 @@
  "Pour l'essai gratuit, les 3 mails que vous m'envoyez sont analysés avec un service d'IA (Claude, d'Anthropic), puis supprimés une fois le résultat envoyé. Retirez avant les noms, téléphones et adresses.": "في التجربة المجانية، تُحلَّل الرسائل الـ3 التي ترسلها إليّ بخدمة ذكاء اصطناعي (Claude من Anthropic)، ثم تُحذف بعد إرسال النتيجة. احذف قبل ذلك الأسماء وأرقام الهاتف والعناوين.",
  "Le bouton « Parler à Tsilo à voix haute » ouvre l'assistant vocal d'ElevenLabs, sur le site d'ElevenLabs. La conversation est traitée et peut être enregistrée par ElevenLabs, selon sa propre politique de confidentialité. N'y donnez pas d'informations sensibles.": "يفتح زر «تحدّث إلى Tsilo صوتيًا» المساعد الصوتي من ElevenLabs على موقع ElevenLabs. تعالج ElevenLabs المحادثة وقد تسجلها وفق سياسة الخصوصية الخاصة بها. لا تقدّم فيها معلومات حساسة.",
  "Pourquoi ?": "لماذا؟",
- "Pour vous recontacter au sujet de votre demande (base légale : votre demande, mesures précontractuelles). Rien d'autre.": "للتواصل معك بشأن طلبك (الأساس القانوني: طلبك، إجراءات ما قبل التعاقد). لا شيء آخر.",
+ "Pour vous recontacter au sujet de votre demande (base légale : votre demande, mesures précontractuelles).": "للتواصل معك بشأن طلبك (الأساس القانوني: طلبك، إجراءات ما قبل التعاقد).",
  "Combien de temps ?": "كم من الوقت؟",
  "3 ans après le dernier échange si vous ne devenez pas client. Pour les clients, pendant le contrat puis pendant les durées imposées par la loi (10 ans pour les factures).": "3 سنوات بعد آخر تواصل إذا لم تصبح عميلًا. وللعملاء، طوال مدة العقد ثم خلال المدد التي يفرضها القانون (10 سنوات للفواتير).",
  "Qui les voit ?": "من يراها؟",
@@ -317,5 +317,11 @@
  "Lecture": "تشغيل",
  "Fermer le menu": "إغلاق القائمة",
  "Pour la formule Essentiel, le client n'a pas de compte Make à créer. Tsilo AI lui envoie sa clé et le guide sous 48 heures après le paiement. Le client installe lui-même le script dans son compte Google, et les demandes qu'il marque du libellé TSILO sont traitées par le compte Make de Tsilo AI.": "في صيغة الأساسي لا يحتاج العميل إلى إنشاء حساب Make. ترسل إليه Tsilo AI المفتاح والدليل خلال 48 ساعة من الدفع. يركّب العميل البرنامج النصي بنفسه في حسابه على Google، وتُعالَج الطلبات التي يضع عليها تصنيف TSILO عبر حساب Make التابع لـ Tsilo AI.",
- "Boutique": "المتجر"
+ "Boutique": "المتجر",
+ "11. Accord sur les données": "11. اتفاق بشأن البيانات",
+ "Avant de brancher la boîte d'un client, Tsilo AI lui envoie un accord sur les données personnelles (article 28 du RGPD). Il précise les données traitées, leur durée de conservation, les mesures de sécurité et les sous-traitants. La boîte n'est branchée qu'après son acceptation écrite (e-mail suffisant).": "قبل ربط صندوق بريد أي عميل، ترسل إليه Tsilo AI اتفاقًا بشأن البيانات الشخصية (المادة 28 من اللائحة العامة لحماية البيانات). يوضح الاتفاق البيانات المعالجة ومدة الاحتفاظ بها وإجراءات الأمان والمعالجين الفرعيين. ولا يُربط الصندوق إلا بعد قبوله كتابيًا (يكفي بريد إلكتروني).",
+ "Si je vous ai écrit en premier": "إذا كنتُ أنا من راسلك أولًا",
+ "Je contacte parfois des professionnels dont l'adresse e-mail est publiée sur leur propre site, pour leur présenter Tsilo AI (base légale : intérêt légitime). Je garde seulement votre nom, votre activité, votre adresse e-mail et nos échanges, pendant 3 ans au plus après le dernier contact. Répondez « stop » et je ne vous écris plus.": "أتواصل أحيانًا مع مهنيين نُشر عنوان بريدهم الإلكتروني على مواقعهم الخاصة، لأعرّفهم بـ Tsilo AI (الأساس القانوني: المصلحة المشروعة). أحتفظ فقط باسمك ونشاطك وعنوان بريدك الإلكتروني ومراسلاتنا، لمدة أقصاها 3 سنوات بعد آخر تواصل. أجب بكلمة «stop» ولن أراسلك مجددًا.",
+ "Et pour un achat ?": "وماذا عن الشراء؟",
+ "Les paiements passent par Stripe ou, pour la boutique, par Shopify. Tsilo AI ne voit jamais votre numéro de carte. Il garde les informations nécessaires à la facture.": "تمر المدفوعات عبر Stripe، أو عبر Shopify بالنسبة إلى المتجر. لا ترى Tsilo AI رقم بطاقتك أبدًا، وتحتفظ بالمعلومات اللازمة للفاتورة."
 }

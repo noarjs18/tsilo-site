@@ -214,7 +214,7 @@
  "Propriété intellectuelle": "知的財産",
  "Les textes, le logo et la mise en page de ce site appartiennent à Tsilo AI. Toute reproduction sans accord écrit est interdite.": "本サイトの文章、ロゴ、レイアウトはTsilo AIに帰属します。書面による許可のない複製は禁止されています。",
  "Conditions générales de vente": "販売条件",
- "Version du 23 décembre 2026. Prestataire : Noa Rajaonarison, EI, nom commercial Tsilo AI, SIRET 133 386 219 00017, contact.tsiloai@gmail.com. Ces conditions s'appliquent uniquement aux prestations vendues à des professionnels (freelances, entreprises, associations), pour les besoins de leur activité. Tsilo AI ne vend pas aux particuliers.": "2026年12月23日版。提供者：Noa Rajaonarison、EI、商号Tsilo AI、SIRET 133 386 219 00017、contact.tsiloai@gmail.com。本条件は、事業上の必要のために事業者（フリーランス、企業、団体）に販売されるサービスにのみ適用されます。Tsilo AIは一般消費者には販売しません。",
+ "Version du 24 décembre 2026. Prestataire : Noa Rajaonarison, EI, nom commercial Tsilo AI, SIRET 133 386 219 00017, contact.tsiloai@gmail.com. Ces conditions s'appliquent uniquement aux prestations vendues à des professionnels (freelances, entreprises, associations), pour les besoins de leur activité. Tsilo AI ne vend pas aux particuliers.": "2026年12月24日版。提供者：Noa Rajaonarison、EI、商号Tsilo AI、SIRET 133 386 219 00017、contact.tsiloai@gmail.com。本条件は、事業上の必要のために事業者（フリーランス、企業、団体）に販売されるサービスにのみ適用されます。Tsilo AIは一般消費者には販売しません。",
  "1. Objet": "1. 目的",
  "Tsilo AI installe et fait fonctionner une automatisation qui trie les demandes reçues sur la boîte Gmail du client, les inscrit dans un tableau Google Sheets et prépare un brouillon de réponse. Tsilo AI n'envoie jamais de message à la place du client.": "Tsilo AIは、顧客のGmailに届いた問い合わせを仕分けし、Googleスプレッドシートに記録し、返信の下書きを用意する自動化を設定し、運用します。Tsilo AIが顧客に代わってメッセージを送信することは決してありません。",
  "2. Offre et prix": "2. プランと料金",
@@ -243,7 +243,7 @@
  "Pour l'essai gratuit, les 3 mails que vous m'envoyez sont analysés avec un service d'IA (Claude, d'Anthropic), puis supprimés une fois le résultat envoyé. Retirez avant les noms, téléphones et adresses.": "無料お試しでは、お送りいただいた3通のメールをAIサービス（AnthropicのClaude）で分析し、結果の送付後に削除します。名前、電話番号、住所は事前に削除してください。",
  "Le bouton « Parler à Tsilo à voix haute » ouvre l'assistant vocal d'ElevenLabs, sur le site d'ElevenLabs. La conversation est traitée et peut être enregistrée par ElevenLabs, selon sa propre politique de confidentialité. N'y donnez pas d'informations sensibles.": "「Tsiloと声で話す」ボタンは、ElevenLabsのサイトで同社の音声アシスタントを開きます。会話はElevenLabsが処理し、同社のプライバシーポリシーに従って録音される場合があります。機密情報は話さないでください。",
  "Pourquoi ?": "目的は？",
- "Pour vous recontacter au sujet de votre demande (base légale : votre demande, mesures précontractuelles). Rien d'autre.": "ご依頼についてご連絡するためです（法的根拠：お客様からの依頼、契約前の措置）。それ以外には使いません。",
+ "Pour vous recontacter au sujet de votre demande (base légale : votre demande, mesures précontractuelles).": "ご依頼についてご連絡するためです（法的根拠：お客様からの依頼、契約前の措置）。",
  "Combien de temps ?": "保存期間は？",
  "3 ans après le dernier échange si vous ne devenez pas client. Pour les clients, pendant le contrat puis pendant les durées imposées par la loi (10 ans pour les factures).": "顧客にならなかった場合は、最後のやり取りから3年間。顧客の場合は、契約期間中と、その後法律で定められた期間（請求書は10年）。",
  "Qui les voit ?": "誰が見ますか？",
@@ -317,5 +317,11 @@
  "Lecture": "再生",
  "Fermer le menu": "メニューを閉じる",
  "Pour la formule Essentiel, le client n'a pas de compte Make à créer. Tsilo AI lui envoie sa clé et le guide sous 48 heures après le paiement. Le client installe lui-même le script dans son compte Google, et les demandes qu'il marque du libellé TSILO sont traitées par le compte Make de Tsilo AI.": "エッセンシャルプランでは、お客様がMakeアカウントを作成する必要はありません。Tsilo AIは支払いから48時間以内にキーとガイドを送ります。お客様はご自身のGoogleアカウントにスクリプトを設定し、TSILOラベルを付けた問い合わせはTsilo AIのMakeアカウントで処理されます。",
- "Boutique": "ショップ"
+ "Boutique": "ショップ",
+ "11. Accord sur les données": "11. データに関する合意",
+ "Avant de brancher la boîte d'un client, Tsilo AI lui envoie un accord sur les données personnelles (article 28 du RGPD). Il précise les données traitées, leur durée de conservation, les mesures de sécurité et les sous-traitants. La boîte n'est branchée qu'après son acceptation écrite (e-mail suffisant).": "お客様のメールボックスを接続する前に、Tsilo AI は個人データに関する合意書（GDPR 第28条）をお送りします。処理するデータ、保存期間、安全対策、再委託先を記載しています。書面（メールで可）で承諾をいただいてから接続します。",
+ "Si je vous ai écrit en premier": "こちらから先にご連絡した場合",
+ "Je contacte parfois des professionnels dont l'adresse e-mail est publiée sur leur propre site, pour leur présenter Tsilo AI (base légale : intérêt légitime). Je garde seulement votre nom, votre activité, votre adresse e-mail et nos échanges, pendant 3 ans au plus après le dernier contact. Répondez « stop » et je ne vous écris plus.": "自社サイトでメールアドレスを公開している事業者の方に、Tsilo AI をご紹介するためにご連絡することがあります（法的根拠：正当な利益）。保存するのは、お名前、業種、メールアドレス、やり取りの内容のみで、最後の連絡から最長3年間です。「stop」とご返信いただければ、以後ご連絡しません。",
+ "Et pour un achat ?": "購入の場合は？",
+ "Les paiements passent par Stripe ou, pour la boutique, par Shopify. Tsilo AI ne voit jamais votre numéro de carte. Il garde les informations nécessaires à la facture.": "お支払いは Stripe、ショップでは Shopify を通じて行われます。Tsilo AI がカード番号を見ることはありません。請求書に必要な情報のみ保存します。"
 }
