@@ -159,6 +159,24 @@ def bloc(page, marque, contenu):
 GLOBE = '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="10" cy="10" r="8"/><path d="M2 10h16M10 2c5 5 5 11 0 16M10 2c-5 5-5 11 0 16"/></svg>'
 
 
+def donnees(page, code, d):
+    """Fiche lue par les moteurs de recherche : qui est Tsilo, ce qu'il vend, à quel prix."""
+    adresse = SITE + ("" if code == "fr" else code + "/")
+    desc = html.unescape(re.search(r'<meta name="description" content="([^"]*)"', page)[1])
+
+    def offre(nom_fr, prix, **plus):
+        return {"@type": "Offer", "name": d.get(nom_fr, nom_fr), "price": prix, "priceCurrency": "EUR", "url": adresse + "#offres", **plus}
+
+    par_mois = {"@type": "UnitPriceSpecification", "price": "24", "priceCurrency": "EUR", "unitCode": "MON"}
+    fiche = {"@context": "https://schema.org", "@graph": [
+        {"@type": "Organization", "@id": SITE + "#tsilo", "name": "Tsilo AI", "url": SITE, "logo": SITE + "media/icone-180.png",
+         "email": "contact.tsiloai@gmail.com", "founder": {"@type": "Person", "name": "Noa Rajaonarison"}},
+        {"@type": "WebSite", "name": "Tsilo AI", "url": adresse, "inLanguage": LANGUES[code]["lang"], "publisher": {"@id": SITE + "#tsilo"}},
+        {"@type": "Service", "name": "Tsilo AI", "description": desc, "url": adresse, "provider": {"@id": SITE + "#tsilo"},
+         "offers": [offre("Pilote 30 jours", "199"), offre("Tsilo Essentiel", "24", priceSpecification=par_mois)]}]}
+    return '<script type="application/ld+json">%s</script>' % json.dumps(fiche, ensure_ascii=False).replace("</", "<\\/")
+
+
 def habiller(page, code, d, fichier=""):
     def items(balise):
         r = []
@@ -170,7 +188,8 @@ def habiller(page, code, d, fichier=""):
 
     mot = html.escape(d.get("@langue", "Langue"))
     page = bloc(page, "hreflang", "\n" + "\n".join('<link rel="alternate" hreflang="%s" href="%s">' % (l["lang"], SITE + ("" if c == "fr" else c + "/")) for c, l in LANGUES.items()) + '\n<link rel="alternate" hreflang="x-default" href="%s">\n' % SITE)
-    page = bloc(page, "select", '\n    <details class="lang l t r" style="--x:289;--y:30"><summary aria-label="%s : %s">%s<span>%s</span></summary><ul>%s</ul></details>' % (mot, LANGUES[code]["nom"], GLOBE, LANGUES[code]["court"], items(True)))
+    page = bloc(page, "select", '\n    <details class="lang l t r" style="--x:289;--y:30"><summary aria-label="%s, %s : %s">%s<span>%s</span></summary><ul>%s</ul></details>' % (LANGUES[code]["court"], mot, LANGUES[code]["nom"], GLOBE, LANGUES[code]["court"], items(True)))
+    page = bloc(page, "donnees", donnees(page, code, d))
     page = bloc(page, "foot", '<nav class="langs" aria-label="%s">%s</nav>' % (mot, items(False)))
     if code != "fr":
         page = bloc(page, "note", '<p class="langnote glass">%s</p>' % d["@note"])
@@ -213,7 +232,7 @@ def main():
         traiter(bloc(bloc(bloc(src, "select", ""), "foot", ""), "hreflang", ""), lambda s: vus.append(s) or s)
         print(json.dumps(list(dict.fromkeys(vus)), ensure_ascii=False, indent=0))
         return
-    nu = bloc(bloc(bloc(src, "select", ""), "foot", ""), "hreflang", "")
+    nu = bloc(bloc(bloc(bloc(src, "select", ""), "foot", ""), "hreflang", ""), "donnees", "")
     apercu = "--apercu" in sys.argv
     sortie = pathlib.Path(sys.argv[-1]) if apercu else RACINE
     if apercu:
