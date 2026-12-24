@@ -214,7 +214,7 @@
  "Propriété intellectuelle": "知识产权",
  "Les textes, le logo et la mise en page de ce site appartiennent à Tsilo AI. Toute reproduction sans accord écrit est interdite.": "本网站的文字、标志和版面设计归 Tsilo AI 所有。未经书面同意，禁止任何复制。",
  "Conditions générales de vente": "一般销售条款",
- "Version du 23 décembre 2026. Prestataire : Noa Rajaonarison, EI, nom commercial Tsilo AI, SIRET 133 386 219 00017, contact.tsiloai@gmail.com. Ces conditions s'appliquent uniquement aux prestations vendues à des professionnels (freelances, entreprises, associations), pour les besoins de leur activité. Tsilo AI ne vend pas aux particuliers.": "2026 年 12 月 23 日版本。服务提供者：Noa Rajaonarison，EI，商号 Tsilo AI，SIRET 133 386 219 00017，contact.tsiloai@gmail.com。本条款仅适用于为业务需要而向专业人士（自由职业者、企业、协会）销售的服务。Tsilo AI 不向个人消费者销售。",
+ "Version du 24 décembre 2026. Prestataire : Noa Rajaonarison, EI, nom commercial Tsilo AI, SIRET 133 386 219 00017, contact.tsiloai@gmail.com. Ces conditions s'appliquent uniquement aux prestations vendues à des professionnels (freelances, entreprises, associations), pour les besoins de leur activité. Tsilo AI ne vend pas aux particuliers.": "2026 年 12 月 24 日版本。服务提供者：Noa Rajaonarison，EI，商号 Tsilo AI，SIRET 133 386 219 00017，contact.tsiloai@gmail.com。本条款仅适用于为业务需要而向专业人士（自由职业者、企业、协会）销售的服务。Tsilo AI 不向个人消费者销售。",
  "1. Objet": "1. 标的",
  "Tsilo AI installe et fait fonctionner une automatisation qui trie les demandes reçues sur la boîte Gmail du client, les inscrit dans un tableau Google Sheets et prépare un brouillon de réponse. Tsilo AI n'envoie jamais de message à la place du client.": "Tsilo AI 安装并运行一套自动化流程，用于整理客户 Gmail 邮箱收到的咨询，将其记录到 Google Sheets 表格中，并准备回复草稿。Tsilo AI 绝不代替客户发送任何消息。",
  "2. Offre et prix": "2. 方案与价格",
@@ -243,7 +243,7 @@
  "Pour l'essai gratuit, les 3 mails que vous m'envoyez sont analysés avec un service d'IA (Claude, d'Anthropic), puis supprimés une fois le résultat envoyé. Retirez avant les noms, téléphones et adresses.": "免费测试时，您发给我的 3 封邮件会使用 AI 服务（Anthropic 的 Claude）进行分析，并在结果发送后删除。请事先删除姓名、电话和地址。",
  "Le bouton « Parler à Tsilo à voix haute » ouvre l'assistant vocal d'ElevenLabs, sur le site d'ElevenLabs. La conversation est traitée et peut être enregistrée par ElevenLabs, selon sa propre politique de confidentialité. N'y donnez pas d'informations sensibles.": "“与 Tsilo 语音对话”按钮会在 ElevenLabs 网站上打开其语音助手。对话由 ElevenLabs 处理，并可能根据其自身的隐私政策被录音。请勿在其中提供敏感信息。",
  "Pourquoi ?": "为什么？",
- "Pour vous recontacter au sujet de votre demande (base légale : votre demande, mesures précontractuelles). Rien d'autre.": "就您的请求与您联系（法律依据：您的请求、合同前措施）。别无他用。",
+ "Pour vous recontacter au sujet de votre demande (base légale : votre demande, mesures précontractuelles).": "就您的请求与您联系（法律依据：您的请求、合同前措施）。",
  "Combien de temps ?": "保存多久？",
  "3 ans après le dernier échange si vous ne devenez pas client. Pour les clients, pendant le contrat puis pendant les durées imposées par la loi (10 ans pour les factures).": "如果您没有成为客户，则为最后一次联系后 3 年。对于客户，为合同期间以及之后法律规定的期限（发票为 10 年）。",
  "Qui les voit ?": "谁能看到？",
@@ -317,5 +317,11 @@
  "Lecture": "播放",
  "Fermer le menu": "关闭菜单",
  "Pour la formule Essentiel, le client n'a pas de compte Make à créer. Tsilo AI lui envoie sa clé et le guide sous 48 heures après le paiement. Le client installe lui-même le script dans son compte Google, et les demandes qu'il marque du libellé TSILO sont traitées par le compte Make de Tsilo AI.": "对于基础版方案，客户无需创建 Make 账户。Tsilo AI 在付款后 48 小时内向其发送密钥和指南。客户自行在其 Google 账户中安装脚本，其标记了 TSILO 标签的咨询由 Tsilo AI 的 Make 账户处理。",
- "Boutique": "商店"
+ "Boutique": "商店",
+ "11. Accord sur les données": "11. 数据协议",
+ "Avant de brancher la boîte d'un client, Tsilo AI lui envoie un accord sur les données personnelles (article 28 du RGPD). Il précise les données traitées, leur durée de conservation, les mesures de sécurité et les sous-traitants. La boîte n'est branchée qu'après son acceptation écrite (e-mail suffisant).": "在连接客户邮箱之前，Tsilo AI 会向客户发送一份个人数据协议（GDPR 第 28 条）。协议说明所处理的数据、保存期限、安全措施和子处理方。只有在客户书面接受后（电子邮件即可）才会连接邮箱。",
+ "Si je vous ai écrit en premier": "如果是我先写信给您",
+ "Je contacte parfois des professionnels dont l'adresse e-mail est publiée sur leur propre site, pour leur présenter Tsilo AI (base légale : intérêt légitime). Je garde seulement votre nom, votre activité, votre adresse e-mail et nos échanges, pendant 3 ans au plus après le dernier contact. Répondez « stop » et je ne vous écris plus.": "我有时会联系在自己网站上公开电子邮箱的专业人士，向他们介绍 Tsilo AI（法律依据：合法利益）。我只保存您的姓名、行业、电子邮箱和我们的往来内容，最长保存至最后一次联系后 3 年。回复“stop”，我就不会再给您写信。",
+ "Et pour un achat ?": "购买时呢？",
+ "Les paiements passent par Stripe ou, pour la boutique, par Shopify. Tsilo AI ne voit jamais votre numéro de carte. Il garde les informations nécessaires à la facture.": "付款通过 Stripe 进行，商店则通过 Shopify 进行。Tsilo AI 永远看不到您的卡号，只保存开具发票所需的信息。"
 }
